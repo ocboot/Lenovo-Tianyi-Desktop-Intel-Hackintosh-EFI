@@ -1,0 +1,43 @@
+{
+  "repo": "Lenovo-Tianyi-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Lenovo Tianyi Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Tianyi Desktop Intel (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "lenovo",
+    "tianyi"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Lenovo/天逸Tianyi/Tianyi 510Pro-141MB",
+      "slug": "lenovo-tianyi-510pro-141mb-efi",
+      "title_en": "Lenovo Tianyi 510Pro-141MB",
+      "folder": "Lenovo-Tianyi-510Pro-141MB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/天逸Tianyi/Tianyi 510Pro-15ICK",
+      "slug": "lenovo-tianyi-510pro-15ick-efi",
+      "title_en": "Lenovo Tianyi 510Pro-15ICK",
+      "folder": "Lenovo-Tianyi-510Pro-15ICK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/天逸Tianyi/TianYi 510S 07ICB",
+      "slug": "lenovo-tianyi-510s-07icb-efi",
+      "title_en": "Lenovo TianYi 510S 07ICB",
+      "folder": "Lenovo-TianYi-510S-07ICB",
+      "version": "1.0.8"
+    }
+  ]
+}
