@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Lenovo Tianyi 510Pro-141MB** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Tianyi-510Pro-141MB-EFI.7z) · [Details](https://ocboot.com/lenovo-tianyi-510pro-141mb-efi/)
-- **Lenovo Tianyi 510Pro-15ICK** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Tianyi-510Pro-15ICK-EFI.7z) · [Details](https://ocboot.com/lenovo-tianyi-510pro-15ick-efi/)
-- **Lenovo TianYi 510S 07ICB** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-TianYi-510S-07ICB-EFI.7z) · [Details](https://ocboot.com/lenovo-tianyi-510s-07icb-efi/)
+- **Lenovo Tianyi 510Pro-141MB** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Tianyi-510Pro-141MB-EFI.7z) · [Details](https://ocboot.com/lenovo-tianyi-510pro-141mb-hackintosh-efi/)
+- **Lenovo Tianyi 510Pro-15ICK** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Tianyi-510Pro-15ICK-EFI.7z) · [Details](https://ocboot.com/lenovo-tianyi-510pro-15ick-hackintosh-efi/)
+- **Lenovo TianYi 510S 07ICB** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-TianYi-510S-07ICB-EFI.7z) · [Details](https://ocboot.com/lenovo-tianyi-510s-07icb-hackintosh-efi/)
 
 ## Installation Guide
 
