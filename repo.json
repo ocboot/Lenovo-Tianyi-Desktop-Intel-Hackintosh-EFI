@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Desktop",
   "display_name": "Lenovo Tianyi Desktop Intel",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Tianyi Desktop Intel (3 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Lenovo Tianyi Desktop Intel Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
